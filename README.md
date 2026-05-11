@@ -15,7 +15,7 @@ I instrumented my own portfolio site (sumantj.xyz) with GA4, tracked real visito
 
 ---
 
-## Performance Dashboard (Last 30 Days)
+## Performance Dashboard 
 
 | Metric | Value |
 |---|---|
